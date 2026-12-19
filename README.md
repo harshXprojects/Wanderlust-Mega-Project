@@ -47,22 +47,22 @@ Wanderlust-Mega-Project2/
 ## 📸 Screenshots
 
 ### Application — Home Page
-![Wanderlust home page](./Assets/screenshots/app-homepage.png)
+![Wanderlust home page](./Assets/app-homepage.png)
 
 ### CI Pipeline — `Wanderlust-CI` (Jenkins)
 Stages shown: SCM checkout, workspace cleanup, Git checkout, Trivy filesystem scan, OWASP dependency check, SonarQube analysis + quality gate, env setup (backend/frontend), Docker image build, and push to DockerHub. The SonarQube quality gate for the `wanderlust` project shows **Passed**.
 
-![Jenkins CI pipeline](./Assets/screenshots/jenkins-ci-pipeline.png)
+![Jenkins CI pipeline](./Assets/jenkins-ci-pipeline.png)
 
 ### CD Pipeline — `Wanderlust-CD` (Jenkins)
 Stages shown: SCM checkout, workspace cleanup, Git checkout, Docker image tag verification, Kubernetes manifest update, and push of the updated manifests back to GitHub (which ArgoCD watches).
 
-![Jenkins CD pipeline](./Assets/screenshots/jenkins-cd-pipeline.png)
+![Jenkins CD pipeline](./Assets/jenkins-cd-pipeline.png)
 
 ### Monitoring — Grafana
 Kubernetes / Compute Resources / Namespace (Pods) dashboard showing live network usage and receive/transmit bandwidth for the `frontend`, `backend`, `mongo` and `redis` pods.
 
-![Grafana pod network dashboard](./Assets/screenshots/grafana-namespace-pods.png)
+![Grafana pod network dashboard](./Assets/grafana-namespace-pods.png)
 
 ---
 
